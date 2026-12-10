@@ -375,7 +375,7 @@ function TrendCharts({ chartData, gates }) {
   return (
     <div style={{
       display: 'grid',
-      gridTemplateColumns: 'repeat(auto-fill, minmax(440px, 1fr))',
+      gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 440px), 1fr))',
       gap: 16,
     }}>
 
